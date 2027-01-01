@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-31T09:23:30Z",
+  "updated_utc": "2027-01-01T09:44:41Z",
   "calls": [
     {
       "title": "Synergy Grant",
-      "deadline": "2026-05-04",
+      "deadline": "2027-05-04",
       "funding_agency": "European Research Council",
       "area": "Science & Innovation",
       "eligibility": "N/A",
@@ -48,7 +48,7 @@
     },
     {
       "title": "Find a funding opportunity",
-      "deadline": "Various dates Wellcome’s PhD Programmes for Health Professionals offer health professionals outstanding research training in supportive and inclusive research environments",
+      "deadline": "Various dates Springboard Awards provide small funding grants to support basic biomedical scientists as they develop their independent research careers",
       "funding_agency": "Wellcome Trust (UK)",
       "area": "Medical Research",
       "eligibility": "N/A",
@@ -182,15 +182,6 @@
       "website": "https://wellcome.org/what-we-do"
     },
     {
-      "title": "PhD Fellowships for Health Professionals",
-      "deadline": "N/A",
-      "funding_agency": "Wellcome Trust (UK)",
-      "area": "Medical Research",
-      "eligibility": "N/A",
-      "budget": "N/A",
-      "website": "https://wellcome.org/research-funding/schemes/phd-fellowships-health-professionals"
-    },
-    {
       "title": "Established researcher",
       "deadline": "N/A",
       "funding_agency": "Wellcome Trust (UK)",
@@ -207,6 +198,15 @@
       "eligibility": "N/A",
       "budget": "£30,000",
       "website": "https://wellcome.org/research-funding/schemes/starter-grants-clinical-lecturers"
+    },
+    {
+      "title": "PhD Fellowships for Health Professionals",
+      "deadline": "N/A",
+      "funding_agency": "Wellcome Trust (UK)",
+      "area": "Medical Research",
+      "eligibility": "N/A",
+      "budget": "N/A",
+      "website": "https://wellcome.org/research-funding/schemes/phd-fellowships-health-professionals"
     },
     {
       "title": "Wellcome Funding",
